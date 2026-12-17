@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+!.env.example
+data/session-secret.txt
+data/users.json
+data/users.json.*.tmp
+firmware-examples/esp32-ota/ota_config.h

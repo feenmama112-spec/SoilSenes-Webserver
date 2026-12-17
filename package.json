@@ -1,0 +1,20 @@
+{
+  "name": "soil-quality-dashboard",
+  "version": "2.0.0",
+  "description": "แดชบอร์ดติดตามคุณภาพดินสองภาษา พร้อมบัญชีผู้ใช้จริง แยกสิทธิ์ admin/user วิเคราะห์ค่า pH ความชื้น อุณหภูมิ ควบคุมอุปกรณ์ผ่าน API และ OTA",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "start:production": "node --env-file-if-exists=.env -e \"process.env.NODE_ENV='production'; require('./server.js')\"",
+    "admin:create": "node --env-file-if-exists=.env scripts/manage-users.js create-admin",
+    "admin:reset": "node --env-file-if-exists=.env scripts/manage-users.js reset-password",
+    "users:list": "node --env-file-if-exists=.env scripts/manage-users.js list"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=22.9.0"
+  }
+}
